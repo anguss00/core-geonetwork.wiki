@@ -1,1 +1,3 @@
 Welcome to the core-geonetwork wiki!
+
+Nice wiki @anguss00. Be a shame if someone edited it...
